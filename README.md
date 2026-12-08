@@ -304,35 +304,38 @@ contact.html
 CSS FILES
 
 home.css
-body {
+{
     margin: 0;
-    padding-top: 100px;
-    padding-bottom: 100px;
-    background-color: rgb(245, 240, 255);
-    color: rgba(19, 139, 131, 0.199);
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 80px;
+}
 
 header {
-    background-color: rgb(107, 94, 47);
-    color: rgb(254, 255, 240);
-    padding: 10px 20px;
+    background-color: #000;
+    color: gold;
+    padding: 20px 35px;
     position: fixed;
     top: 0;
-    left: 0;
     width: 100%;
-    height: 70px;
-    box-sizing: border-box;
+    height: 85px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    border-bottom: 2px solid gold;
 }
 
 header h1 {
     font-size: 30px;
-    margin: 0;
+    letter-spacing: 2px;
 }
 
 .navigation {
@@ -341,411 +344,387 @@ header h1 {
 }
 
 .navigation a {
-    color: rgb(74, 35, 230);
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    padding: 8px 4px;
-}
-
-.navigation a:hover {
-    color: rgb(218, 32, 32);
-    border-bottom: 2px solid;
-}
-
-
-
-
-main {
-    padding: 40px 20px;
-}
-
-.box {
-    width: 600px;
-    margin: auto;
-    background-color: rgb(255, 240, 240);
-    padding: 25px;
-    border: 2px solid rgb(218, 32, 147);
-    border-radius: 10px;
-}
-
-.box h2 {
-    color: rgb(107, 47, 47);
-    font-size: 30px;
-    margin: 10px;
-}
-
-.box h3 {
-    color: rgb(218, 32, 125);
-    font-size: 17px;
-    font-weight: normal;
-    margin: 10px;
-}
-
-.box img {
-    width: 400px;
-    height: 220px;
-    object-fit: cover;
-    border: 2px solid rgb(218, 32, 125);
-    border-radius: 8px;
-    margin: 15px;
-}
-
-.box p {
-    font-size: 16px;
-    line-height: 1.5;
-    margin: 10px;
-}
-
-
-
-
-footer {
-    background-color: rgb(107, 47, 47);
-    color: rgb(255, 244, 240);
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 80px;
-    box-sizing: border-box;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-footer p {
+    color: white;
+    text-decoration: none;
     font-size: 15px;
-}
-
-menu.css
-body {
-    margin: 0;
-    padding-top: 100px;
-    padding-bottom: 100px;
-    background-color: rgb(240, 255, 255);
-    color: rgb(95, 19, 139);
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-}
-
-
-header {
-    background-color: rgb(47, 75, 107);
-    color: ivory;
-    padding: 10px 25px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100px;
-    box-sizing: border-box;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-header h1 {
-    font-size: 30px;
-    margin: 0;
-}
-
-.navigation {
-    display: flex;
-    gap: 26px;
-}
-
-.navigation a {
-    color: rgb(240, 249, 255);
-    font-size: 15px;
-    font-weight: bold;
-    padding: 7px;
 }
 
 .navigation a:hover {
     color: gold;
 }
 
+main {
+    padding: 45px 20px;
+}
+
+.box {
+    width: 650px;
+    max-width: 90%;
+    margin: auto;
+    padding: 30px;
+    background-color: #202020;
+    border: 1px solid gold;
+    border-radius: 5px;
+}
+
+.box h2 {
+    color: gold;
+    font-size: 35px;
+    margin: 15px;
+}
+
+.box h3 {
+    color: #e5c76b;
+    margin: 15px;
+}
+
+.box img {
+    width: 90%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: 15px;
+}
+
+.box p {
+    color: #ddd;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 12px;
+}
+
+footer {
+    background-color: black;
+    color: gold;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid gold;
+}
 
 
+
+menu.css
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #151515;
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 75px;
+}
+
+header {
+    background-color: black;
+    color: gold;
+    padding: 20px 35px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid gold;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navigation a:hover {
+    color: gold;
+}
 
 main {
-    padding: 30px 20px;
+    padding: 35px 20px;
 }
 
 main h1 {
-    color: rgb(52, 47, 107);
+    color: gold;
     font-size: 38px;
-    margin-bottom: 5px;
+    margin-bottom: 12px;
 }
 
 .tagline {
-    color: rgb(60, 32, 218);
+    color: #ddd;
     font-style: italic;
     margin-bottom: 30px;
 }
 
-
-
-
 .menu-container {
-    width: 900px;
-    max-width: 85%;
+    max-width: 1000px;
     margin: auto;
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 25px;
     flex-wrap: wrap;
 }
 
-
-
-
 .food {
-    background-color: white;
-    border: 2px solid rgb(218, 32, 32);
-    border-radius: 10px;
-    padding: 15px;
-    width: 250px;
+    width: 270px;
+    background-color: #252525;
+    padding: 18px;
+    border: 1px solid #b99b40;
+    border-radius: 8px;
 }
-
-
-
 
 .food img {
     width: 100%;
-    height: 140px;
+    height: 170px;
     object-fit: cover;
-    border-radius: 8px;
-    border: 2px solid rgb(113, 32, 218);
+    border-radius: 5px;
 }
-
-
-
 
 .food h3 {
-    color: rgb(58, 47, 107);
-    margin:  5px;
-    font-size: 18px;
+    color: gold;
+    font-size: 20px;
+    margin: 12px;
 }
-
-
-
 
 .food p {
-    color: rgb(32, 35, 218);
-    font-size: 17px;
-    font-weight: bold;
-    margin: 5px;
+    color: white;
+    font-size: 18px;
+    margin: 8px;
 }
 
+.food:hover {
+    border: 2px solid gold;
+    transform: scale(1.04);
+}
 
 footer {
-    background-color: rgb(56, 47, 107);
-    color: rgb(240, 255, 254);
+    background-color: black;
+    color: gold;
     position: fixed;
     bottom: 0;
-    left: 0;
     width: 100%;
-    height: 100px;
-    box-sizing: border-box;
+    height: 65px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-footer p {
-    font-size: 20px;
-}
 
 admin.css
-body {
+{
     margin: 0;
-    padding-top: 100px;
-    padding-bottom: 100px;
-    background-color: ivory;
-    color: rgb(55, 19, 139);
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    background-color: #101010;
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 75px;
+}
 
 header {
-    background-color: rgb(60, 47, 107);
-    color: ivory;
-    padding: 10px 25px;
+    background-color: black;
+    color: gold;
+    padding: 20px 35px;
     position: fixed;
     top: 0;
-    left: 0;
     width: 100%;
-    height: 80px;
-    box-sizing: border-box;
+    height: 85px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    border-bottom: 2px solid gold;
 }
 
 header h1 {
-    font-size: 35px;
-    margin: 0;
+    font-size: 30px;
 }
 
 .navigation a {
-    color: rgb(240, 255, 254);
-    margin: 12px;
-    font-size: 15px;
+    color: white;
+    text-decoration: none;
+    margin: 15px;
 }
 
+.navigation a:hover {
+    color: gold;
+}
+
+main {
+    padding: 35px 20px;
+}
 
 main h2 {
-    font-size: 30px;
-    margin-bottom: 5px;
+    color: gold;
+    font-size: 32px;
+    margin: 15px;
 }
 
 .tagline {
-    color: rgb(184, 89, 11);
+    color: #ccc;
     font-style: italic;
-    margin: 25px;
+    margin: 20px;
 }
-
 
 .members {
     display: flex;
     justify-content: center;
-    gap: 20px;
-    margin: 15px auto;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px auto;
 }
 
 .member {
-    width: 180px;
-    padding: 12px;
-    border: 2px solid rgb(134, 32, 218);
-    border-radius: 18px;
-    background-color: ivory;
+    width: 220px;
+    padding: 20px;
+    background-color: #252525;
+    border: 1px solid gold;
+    border-radius: 10px;
 }
 
 .member img {
-    width: 120;
-    height: 120px;
-    border-radius: 12px;
-    margin: 15px;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid gold;
+    margin: 10px;
 }
 
 .member h3 {
-    font-size: 17px;
-    margin: 10px 0 5px;
+    color: gold;
+    font-size: 19px;
+    margin: 10px;
 }
 
 .member p {
-    font-size: 14px;
-    margin: 5px;
-    color: rgb(184, 115, 11);
+    color: #ddd;
+    font-size: 15px;
+    margin: 8px;
 }
 
-
 footer {
-    background-color: rgb(107, 54, 47);
-    color: ivory;
+    background-color: black;
+    color: gold;
     position: fixed;
     bottom: 0;
-    left: 0;
     width: 100%;
-    height: 90px;
-    box-sizing: border-box;
+    height: 65px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-footer p {
-    font-size: 15px;
-}
-
 contact.css
-body {
+{
     margin: 0;
-    padding-top: 100px;
-    padding-bottom: 100px;
-    background-color: ivory;
-    color: rgb(127, 19, 139);
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-
+body {
+    background-color: #151515;
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 75px;
+}
 
 header {
-    background-color: rgb(53, 47, 107);
-    color: ivory;
-    padding: 10px 25px;
+    background-color: black;
+    color: gold;
+    padding: 20px 35px;
     position: fixed;
     top: 0;
-    left: 0;
     width: 100%;
-    height: 90px;
-    box-sizing: border-box;
+    height: 85px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    border-bottom: 2px solid gold;
 }
 
 header h1 {
-    font-size: 32px;
-    margin: 0;
+    font-size: 30px;
 }
 
 .navigation a {
-    color: ivory;
-    margin: 12px;
-    font-size: 15px;
+    color: white;
+    text-decoration: none;
+    margin: 15px;
 }
 
+.navigation a:hover {
+    color: gold;
+}
 
 .contact {
-    width: 55%;
-    margin: 340px;
-    padding: 8px;
-    border: 3px solid rgb(57, 32, 218);
-    border-radius: 20px;
-    box-sizing: border-box;
+    width: 550px;
+    max-width: 90%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #252525;
+    border: 1px solid gold;
+    border-radius: 10px;
 }
 
 .contact h2 {
-    font-size: 25px;
+    color: gold;
+    font-size: 30px;
     margin: 15px;
 }
 
 .contact p {
-    font-size: 15px;
+    color: #ddd;
+    font-size: 16px;
     line-height: 2;
     margin: 10px;
 }
 
 .contact img {
-    width: 60%;
-    height: 200px;
-    border-radius: 15px;
+    width: 90%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
     margin: 15px;
+    border: 1px solid gold;
 }
 
-
 footer {
-    background-color: rgb(107, 47, 89);
-    color: ivory;
+    background-color: black;
+    color: gold;
     position: fixed;
     bottom: 0;
-    left: 0;
     width: 100%;
-    height: 80px;
-    box-sizing: border-box;
+    height: 65px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-footer p {
-    font-size: 15px;
-}
+```
 
 
 
