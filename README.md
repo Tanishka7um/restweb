@@ -28,6 +28,7 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
+```
 HTML FILES
 home.html
 
