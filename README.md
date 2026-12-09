@@ -732,19 +732,9 @@ footer {
 
 
 ## OUTPUT:
-home page:
-c:\Users\acer\Pictures\Screenshots\Screenshot (48).png
-
-menu page:
-c:\Users\acer\Pictures\Screenshots\Screenshot (49).png
-
-admin page:
-c:\Users\acer\Pictures\Screenshots\Screenshot (50).png
-
-contact page:
-c:\Users\acer\Pictures\Screenshots\Screenshot (51).png
-
-server page:
-![alt text](<Screenshot (31).png>)
+![alt text](<Screenshot (48).png>)
+![alt text](<Screenshot (49).png>)
+![alt text](<Screenshot (50).png>)
+![alt text](<Screenshot (51).png>)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
