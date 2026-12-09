@@ -733,16 +733,16 @@ footer {
 
 ## OUTPUT:
 home page:
-![alt text](<Screenshot (32).png>)
+c:\Users\acer\Pictures\Screenshots\Screenshot (48).png
 
 menu page:
-![alt text](<Screenshot (33).png>)
+c:\Users\acer\Pictures\Screenshots\Screenshot (49).png
 
 admin page:
-![alt text](<Screenshot (34).png>)
+c:\Users\acer\Pictures\Screenshots\Screenshot (50).png
 
 contact page:
-![alt text](<Screenshot (35).png>)
+c:\Users\acer\Pictures\Screenshots\Screenshot (51).png
 
 server page:
 ![alt text](<Screenshot (31).png>)
